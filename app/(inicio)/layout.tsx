@@ -11,16 +11,14 @@ export default function InicioLayout({ children }: { children: React.ReactNode }
 
     return (
         <main className="flex flex-col md:grid md:grid-cols-[1fr_0.45fr] md:h-screen bg-neutral-700">
-              <div className="md:grid md:grid-rows-[1.7fr_1.2fr]">
+              <div className="min-h-0 min-w-0 md:grid md:grid-rows-[minmax(0,1.7fr)_minmax(0,1.2fr)]">
                 {/* Destacado */}
-                <section className="relative bg-neutral-700 p-8 md:p-6 overflow-hidden flex items-center justify-center md:py-2">
-                  {cargando && <Cargando tipo="cortometraje" color="white" />}
+                <section className="relative min-h-0 relative bg-neutral-700 p-8 md:p-6 overflow-hidden flex items-center justify-center md:py-2">
+                  {cargando && <Cargando color="white" />}
         
-                  {/* El iframe se renderiza desde el principio (aunque se mantiene invisible) para evitar el efecto de fade in */}
-                  <iframe className={`h-65  md:h-full w-[100%] md:w-[75%] ${cargando ? "invisible" : "visible"}`}
-                    src={DESTACADO}
-                    title="Cortometraje de Péndulo a media oscuridad"
-                    allowFullScreen onLoad={() => setCargando(false)}
+                  <img className={`h-65 rounded-2xl md:h-full w-[100%] md:w-[75%] object-cover object-left ${cargando ? "invisible" : "visible"}`}
+                    src={DESTACADO.enlace} title={DESTACADO.titulo}
+                    onLoad={() => setCargando(false)}
                   />
                 </section>
 

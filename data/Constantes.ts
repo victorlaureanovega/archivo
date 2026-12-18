@@ -2,7 +2,10 @@ import { PUBLICACIONES } from "./Publicaciones";
 import { BLOG } from "./Blog";
 import { OTROS } from "./Otros";
 
-export const DESTACADO = "https://www.youtube.com/embed/z6mUjEQjh_g";
+export const DESTACADO = {
+    enlace: "https://drive.google.com/thumbnail?id=10Ivo3S5gwAuFysBvJDJFBMCFKujCTAJm&sz=w1920",
+    titulo: "Dársena"
+};
 
 export const SECCIONES = [
     {

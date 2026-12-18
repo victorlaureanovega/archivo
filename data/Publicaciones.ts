@@ -1,12 +1,12 @@
 export const PUBLICACIONES = [
     {
-        nombre: "Ciudades de treinta minutos",
-        enlace: "https://www.amazon.com.mx/dp/B0DDG41VF1",
-        anio: 2024
+        nombre: "Dársena",
+        enlace: "https://www.amazon.com.mx/dp/B0HWR24V1T",
+        anio: 2026
     },
     {
-        nombre: "El cielo de Laika",
-        enlace: "",
+        nombre: "Ciudades de treinta minutos",
+        enlace: "https://www.amazon.com.mx/dp/B0DDG41VF1",
         anio: 2024
     },
     {
