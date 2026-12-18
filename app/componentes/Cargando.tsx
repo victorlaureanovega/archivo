@@ -1,6 +1,6 @@
 import type { ICirculoCarga } from "@/app/utilidades/Interfaces";
 
-export default function Cargando({ tipo, color }: ICirculoCarga) {
+export default function Cargando({ color }: ICirculoCarga) {
     return (
         <div className={`absolute inset-0 flex flex-col items-center justify-center gap-4 text-${color}`}>
             <svg className="animate-spin h-8 w-8" viewBox="0 0 24 24">
@@ -8,8 +8,6 @@ export default function Cargando({ tipo, color }: ICirculoCarga) {
                 
                 <path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v4a4 4 0 00-4 4H4z" />
             </svg>
-
-            <span>Cargando {tipo}...</span>
         </div>
     );
 }
