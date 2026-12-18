@@ -16,7 +16,7 @@ export default function InicioLayout({ children }: { children: React.ReactNode }
                 <section className="relative min-h-0 relative bg-neutral-700 p-8 md:p-6 overflow-hidden flex items-center justify-center md:py-2">
                   {cargando && <Cargando color="white" />}
         
-                  <img className={`h-65  md:h-full w-[100%] md:w-[75%] object-contain ${cargando ? "invisible" : "visible"}`}
+                  <img className={`h-65 rounded-2xl md:h-full w-[100%] md:w-[75%] object-cover object-left ${cargando ? "invisible" : "visible"}`}
                     src={DESTACADO.enlace} title={DESTACADO.titulo}
                     onLoad={() => setCargando(false)}
                   />

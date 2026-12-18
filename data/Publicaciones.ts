@@ -1,7 +1,7 @@
 export const PUBLICACIONES = [
     {
         nombre: "Dársena",
-        enlace: "",
+        enlace: "https://www.amazon.com.mx/dp/B0HWR24V1T",
         anio: 2026
     },
     {

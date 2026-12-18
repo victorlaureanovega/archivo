@@ -3,7 +3,7 @@ import { BLOG } from "./Blog";
 import { OTROS } from "./Otros";
 
 export const DESTACADO = {
-    enlace: "https://drive.google.com/thumbnail?id=1Hv0TnKHBoVNx0sKp2-3_1mf2HRprEowG&sz=w1920",
+    enlace: "https://drive.google.com/thumbnail?id=10Ivo3S5gwAuFysBvJDJFBMCFKujCTAJm&sz=w1920",
     titulo: "Dársena"
 };
 
